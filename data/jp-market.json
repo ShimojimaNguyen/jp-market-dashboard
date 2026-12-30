@@ -1,148 +1,148 @@
 {
   "schemaVersion": "1.0",
-  "asof": "2026-12-29",
-  "generatedAtJst": "2026-12-30T00:30:03+09:00",
+  "asof": "2026-12-30",
+  "generatedAtJst": "2026-12-30T23:45:50+09:00",
   "quality": {
-    "primeTurnover": "proxy"
+    "primeTurnover": "live"
   },
   "primeTurnover": {
-    "yen": 5249988120770,
-    "trillionYen": 5.25,
-    "n": 785,
+    "yen": 5894693659570,
+    "trillionYen": 5.895,
+    "n": 783,
     "unit": "円",
-    "note": "最終ページの寄与が 0.34%（目安 0.3% 以下）。裾を拾いきれておらず、合計は過小の可能性"
+    "note": null
   },
   "allMarketsTurnover": {
-    "yen": 5869798298180,
-    "trillionYen": 5.87,
+    "yen": 6471925563394,
+    "trillionYen": 6.472,
     "n": 1000
   },
   "coverage": {
     "pages": 20,
     "rowsPerPage": 50,
-    "lastPageContributionPct": 0.337,
+    "lastPageContributionPct": 0.293,
     "method": "売買代金ランキング上位1000銘柄を足し上げた値。全銘柄の総和ではない。2026-09-18 の実測では20ページで市場全体の 98.2%、以降15ページの追加寄与は 1.8%"
   },
   "topByTurnover": [
     {
       "code": "285A",
       "name": "キオクシアホールディングス(株)",
-      "pct": 1.92,
-      "turnoverYen": 907056728100
+      "pct": 4.09,
+      "turnoverYen": 1180327402800
     },
     {
       "code": "6857",
       "name": "(株)アドバンテスト",
-      "pct": 3.26,
-      "turnoverYen": 329638066000
+      "pct": 0.04,
+      "turnoverYen": 322141468000
     },
     {
       "code": "9984",
       "name": "ソフトバンクグループ(株)",
-      "pct": 0.97,
-      "turnoverYen": 255871590500
+      "pct": 0.23,
+      "turnoverYen": 282063273300
     },
     {
       "code": "6920",
       "name": "レーザーテック(株)",
-      "pct": 1.69,
-      "turnoverYen": 237992256000
+      "pct": -0.4,
+      "turnoverYen": 161439209000
     },
     {
       "code": "5803",
       "name": "(株)フジクラ",
-      "pct": 5.35,
-      "turnoverYen": 117359895550
+      "pct": 1.25,
+      "turnoverYen": 146909888900
     },
     {
       "code": "8035",
       "name": "東京エレクトロン(株)",
-      "pct": 2.92,
-      "turnoverYen": 98015222100
-    },
-    {
-      "code": "6324",
-      "name": "(株)ハーモニック・ドライブ・システムズ",
-      "pct": 5.26,
-      "turnoverYen": 94810342200
+      "pct": -1.02,
+      "turnoverYen": 95678612700
     },
     {
       "code": "4062",
       "name": "イビデン(株)",
-      "pct": 2.43,
-      "turnoverYen": 83315336200
-    },
-    {
-      "code": "6976",
-      "name": "太陽誘電(株)",
-      "pct": 2.09,
-      "turnoverYen": 75909815700
-    },
-    {
-      "code": "6146",
-      "name": "(株)ディスコ",
-      "pct": 2.01,
-      "turnoverYen": 70513768000
-    },
-    {
-      "code": "8306",
-      "name": "(株)三菱ＵＦＪフィナンシャル・グループ",
-      "pct": 0.98,
-      "turnoverYen": 69221386200
-    },
-    {
-      "code": "6902",
-      "name": "(株)デンソー",
-      "pct": 1.58,
-      "turnoverYen": 64765840200
-    },
-    {
-      "code": "7011",
-      "name": "三菱重工業(株)",
-      "pct": 3.49,
-      "turnoverYen": 57970450500
+      "pct": 0.29,
+      "turnoverYen": 90796445400
     },
     {
       "code": "7974",
       "name": "任天堂(株)",
-      "pct": 1.51,
-      "turnoverYen": 56076593200
+      "pct": 1.67,
+      "turnoverYen": 84002788100
     },
     {
-      "code": "5801",
-      "name": "古河電気工業(株)",
-      "pct": 5.56,
-      "turnoverYen": 56040045400
+      "code": "6324",
+      "name": "(株)ハーモニック・ドライブ・システムズ",
+      "pct": -2.66,
+      "turnoverYen": 82911453200
     },
     {
-      "code": "8630",
-      "name": "ＳＯＭＰＯホールディングス(株)",
-      "pct": 1.46,
-      "turnoverYen": 52535810800
+      "code": "6976",
+      "name": "太陽誘電(株)",
+      "pct": 0.5,
+      "turnoverYen": 78583452300
+    },
+    {
+      "code": "8306",
+      "name": "(株)三菱ＵＦＪフィナンシャル・グループ",
+      "pct": 0.0,
+      "turnoverYen": 69689297300
     },
     {
       "code": "9983",
       "name": "(株)ファーストリテイリング",
-      "pct": 0.91,
-      "turnoverYen": 51387151000
+      "pct": 0.51,
+      "turnoverYen": 58916844000
     },
     {
-      "code": "8316",
-      "name": "(株)三井住友フィナンシャルグループ",
-      "pct": 0.72,
-      "turnoverYen": 44431617250
+      "code": "5801",
+      "name": "古河電気工業(株)",
+      "pct": -0.69,
+      "turnoverYen": 57638561700
     },
     {
-      "code": "6981",
-      "name": "(株)村田製作所",
-      "pct": 2.58,
-      "turnoverYen": 44280369000
+      "code": "6146",
+      "name": "(株)ディスコ",
+      "pct": -0.34,
+      "turnoverYen": 56674118000
     },
     {
       "code": "7203",
       "name": "トヨタ自動車(株)",
-      "pct": 0.08,
-      "turnoverYen": 40751377700
+      "pct": 2.05,
+      "turnoverYen": 56352809700
+    },
+    {
+      "code": "6981",
+      "name": "(株)村田製作所",
+      "pct": -0.62,
+      "turnoverYen": 53353060300
+    },
+    {
+      "code": "6758",
+      "name": "ソニーグループ(株)",
+      "pct": 0.54,
+      "turnoverYen": 47665944000
+    },
+    {
+      "code": "6501",
+      "name": "(株)日立製作所",
+      "pct": 0.99,
+      "turnoverYen": 47507184600
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業(株)",
+      "pct": -0.59,
+      "turnoverYen": 44749161200
+    },
+    {
+      "code": "8316",
+      "name": "(株)三井住友フィナンシャルグループ",
+      "pct": 0.02,
+      "turnoverYen": 43979122750
     }
   ],
   "source": "Yahoo!ファイナンス 売買代金ランキング（market=all、行ごとの市場区分でプライムを抽出）"
